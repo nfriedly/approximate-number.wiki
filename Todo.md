@@ -16,7 +16,7 @@ console.log(approx(1234, {round: true}));
 
 Maybe add a few more examples with each config option
 
-reverse function - 10m => 10000000 - https://stackoverflow.com/q/37925968/933879
+reverse function: 10m => 10000000 - https://stackoverflow.com/q/37925968/933879
 
 binary option - bits and bytes, powers of 2, use gigabyte, terabyte, petabyte, etc
 
